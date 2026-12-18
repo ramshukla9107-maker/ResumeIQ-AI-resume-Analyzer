@@ -1,0 +1,78 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResumeIQ - AI Resume Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body><header>
+    <nav class="navbar">
+        <h2>Resume<span>IQ</span></h2>
+        <a href="#analyzer" class="nav-btn">Get Started</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Make Your Resume <span>AI Ready with Ram</span></h1>
+    <p>Analyze your resume, improve your skills and get ready for your dream job.</p>
+
+    <div class="upload-box" id="analyzer">
+        <h2>Upload Your Resume</h2>
+        <p>Upload your PDF resume to get started</p>
+
+        <input type="file" id="resumeFile" accept=".pdf">
+
+        <textarea id="jobDescription"
+        placeholder="Paste your Job Description here..."></textarea>
+
+        <button id="analyzeBtn">Analyze My Resume</button>
+
+        <p id="message"></p>
+        <div id="resultSection" style="display: none;">
+
+    <h2>Resume Analysis Results</h2>
+
+    <div class="score-container">
+        <div>
+            <h3>Resume Score</h3>
+            <p id="resumeScore">0/100</p>
+        </div>
+
+        <div>
+            <h3>ATS Score</h3>
+            <p id="atsScore">0/100</p>
+        </div>
+
+        <div>
+            <h3>Skills Match</h3>
+            <p id="skillsMatch">0%</p>
+        </div>
+    </div>
+
+    <h3>Strengths</h3>
+    <ul id="strengths"></ul>
+
+    <h3>Weaknesses</h3>
+    <ul id="weaknesses"></ul>
+
+    <h3>Missing Skills</h3>
+    <ul id="missingSkills"></ul>
+
+    <h3>Suggestions</h3>
+    <ul id="suggestions"></ul>
+
+    <h3>AI Summary</h3>
+    <p id="summary"></p>
+
+</div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 ResumeIQ | AI Powered Resume Analyzer</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
